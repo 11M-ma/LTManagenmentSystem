@@ -1,0 +1,23 @@
+# 环境变量（含真实密钥，绝对不能提交）
+.env
+
+# 前端
+node_modules/
+dist-admin/
+dist-company/
+
+# 后端
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+ltms.zip

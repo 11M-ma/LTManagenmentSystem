@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', Arial, sans-serif;
+}
+
+#app {
+  height: 100%;
+}
+
+// Element Plus 自定义样式
+.el-container {
+  height: 100%;
+}
+
+// 卡片边距
+.page-container {
+  padding: 20px;
+}
+
+// 搜索栏
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #f5f7fa;
+  border-radius: 4px;
+}
+
+// 操作按钮区
+.action-bar {
+  margin-bottom: 16px;
+}
+
+// 状态标签
+.status-tag-pending {
+  background-color: #e6a23c;
+  color: #fff;
+}
+.status-tag-transit {
+  background-color: #409eff;
+  color: #fff;
+}
+.status-tag-delivered {
+  background-color: #67c23a;
+  color: #fff;
+}
